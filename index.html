@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Matematika</title>
+</head>
+
+<body>
+    <h1>Belajar Javascript</h1>
+
+    <script>
+
+        function myGame() {
+
+            let nama = prompt("Masukan nama kamu:");
+
+            while (true) {
+
+                let lanjut = confirm("Halo " + nama + ", lanjutkan bermain?");
+
+                if (lanjut == true) {
+
+                    let quest1 = prompt("2 + 2 = ?");
+
+                    if (quest1 == 4) {
+                        alert("Benar, " + nama + "!");
+                    } else {
+                        alert("Yahh salah, " + nama);
+                        break;
+                    }
+
+                    let quest2 = prompt("9 * 12 = ?");
+
+                    if (quest2 == 108) {
+                        alert("Benar lagi, " + nama + "!");
+                        alert("Horeee " + nama + ", Semua Jawaban Kamu Benar!");
+                    } else {
+                        alert("Yahh salah, " + nama);
+                        break;
+                    }
+
+                } else {
+                    alert(nama + ", kamu berhenti bermain");
+                    break;
+                }
+            }
+        }
+
+    </script>
+
+    <button onclick="myGame()">Klik</button>
+
+</body>
+
+</html>
